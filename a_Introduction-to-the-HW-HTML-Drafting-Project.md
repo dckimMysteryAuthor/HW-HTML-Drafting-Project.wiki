@@ -4,13 +4,13 @@
 
 _Well done! You have found this illustrious wiki!_ The goal of the pages which you have chosen to broach upon is to proffer adequate description of both _user interaction with_ and _file structure of_ the HW HTML Drafting Program. Don't worry, this wiki will not be overly technical in nature but, I have been known to take liberties with turn of phrase.
 
-![Horizontal break-line, six large stars](0_images\a_hbl.png)
+![Horizontal break-line, six large stars](./0_images/a_hbl.png)
 
 ## We shall begin with what seems like a very complicated keyboard layout.
 
 Just have a look at the following diagram: It looks so complex that it maybe can't even be explained, right?
 
-![We see the fairly simple layout of the HW HTML Drafting Program shown in multiple colours](1_keymaps\a_keymap.png)
+![We see the fairly simple layout of the HW HTML Drafting Program shown in multiple colours](./1_keymaps/a_keymap.png)
 
 Wow, just look at all of those bright colours on this wordless key-map! It's enough to give somebody flashbacks of recent eye-strain. Are your hands feeling numb yet? Hopefully I am kidding because this keyboard layout isn't really so complicated at all. The reason for that is very simple: The entire program works completely inside of your web-browser.  So, why does that matter?
 
@@ -24,7 +24,7 @@ For now, let us continue on into the first of the _very simple looking_ key-maps
 
 The following key-map is a bit smaller than the last one because I have decided that the number-pad will be treated separately, and so we will learn about it later. For now, the most important keys that we can consider are the `alphabet keys`, basically the ones in the middle.
 
-![This diagram highlights the caps-lock key and the letter keys for the purpose of illustrating their importance in the HW HTML Drafting Program](1_keymaps\b_keymap.png)
+![This diagram highlights the caps-lock key and the letter keys for the purpose of illustrating their importance in the HW HTML Drafting Program](./1_keymaps/b_keymap.png)
 
 So, you can see from this illustration that we have the letters in the middle, and the `caps lock` key over there on the left shown in yellow. Notice the keys highlighted in blue? Those blue keys have the same functions in both _Construction-Mode_ and _Style-Mode_.
 
@@ -42,4 +42,4 @@ However, if you prefer, **learning the finer points** of that thing which we cal
 
 ## [Find here your path to the article telling about 'The Basics of _Style-Mode_'](e_The-Basics-of-Style-Mode.md)
 
-![f_hbl.png](0_images\f_hbl.png)
+![f_hbl.png](./0_images/f_hbl.png)
