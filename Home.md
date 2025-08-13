@@ -1,6 +1,6 @@
 # Wiki Home: A Descriptive Contents
 
-![b_hbl.png](0_images/b_hbl.png)
+![b_hbl.png](0_images\b_hbl.png)
 
 # HW HTML Drafting Project
 
