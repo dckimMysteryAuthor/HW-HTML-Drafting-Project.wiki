@@ -2,7 +2,7 @@
 
 [Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project.md)
 
-![g_hbl.png](0_images\g_hbl.png)
+![g_hbl.png](0_images/g_hbl.png)
 
 ## What's so special about the `shift` key?
 
@@ -14,7 +14,7 @@ The _Three Colour System_ is deeply ingrained into the foundation of this projec
 
 Yes, the `shift` key enables a keyboard or mouse function to be applied to an entire group. This simple and general rule allows us to describe the user experience of the program in fewer words, and it clearer terms, hence reducing the learning curve to a more casual and shallow meander. There are some things to learn but, it's not as overwhelming as with other programs.
 
-![n_hbl.png](0_images\n_hbl.png)
+![n_hbl.png](0_images/n_hbl.png)
 
 ### There is some joy in a minimal and focused program.
 
@@ -50,7 +50,7 @@ The interesting thing here is that there is a clean separation between what key-
 
 Here is that same drawing, from the introduction, shown again:
 
-![a_keymap.png](1_keymaps\a_keymap.png)
+![a_keymap.png](1_keymaps/a_keymap.png)
 
 ## Just to build a little bit of mystery back into this tale: How does the program tell whether the `caps lock` is on or off?
 
