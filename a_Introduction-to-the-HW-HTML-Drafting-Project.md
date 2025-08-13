@@ -10,7 +10,7 @@ _Well done! You have found this illustrious wiki!_ The goal of the pages which y
 
 Just have a look at the following diagram: It looks so complex that it maybe can't even be explained, right?
 
-![We see the fairly simple layout of the HW HTML Drafting Program shown in multiple colours](./1_keymaps/a_keymap.png)
+![We see the fairly simple keyboard layout of the HW HTML Drafting Program shown in multiple colours](./1_keymaps/a_keymap.png)
 
 Wow, just look at all of those bright colours on this wordless key-map! It's enough to give somebody flashbacks of recent eye-strain. Are your hands feeling numb yet? Hopefully I am kidding because this keyboard layout isn't really so complicated at all. The reason for that is very simple: The entire program works completely inside of your web-browser.  So, why does that matter?
 

@@ -1,6 +1,6 @@
 # Wiki Home: A Descriptive Contents
 
-![b_hbl.png](./0_images/b_hbl.png)
+![A Large Star With Lines Extending To the Right](./0_images/b_hbl.png)
 
 # HW HTML Drafting Project
 
