@@ -36,7 +36,7 @@ The keys which are indicated with the little red stars have a special function: 
 
 It is suggested that, if this is your first time reading through this wiki, that you first read about _Construction-Mode_. After all, if you have not '_constructed_' anything, there will be nothing to '_style_'.
 
-## [Find here  a way to the article covering 'The Basics of _Construction-Mode_'](d_The_Basics_of_Construction)
+## [Find here  a way to the article covering 'The Basics of _Construction-Mode_'](d_The-Basics-of-Construction-Mode)
 
 However, if you prefer, **learning the finer points** of that thing which we call *Style-Mode*, the next one might be more to your liking. Fonts, colours, corners, padding, overflow, classes: What's not to like about that?
 
