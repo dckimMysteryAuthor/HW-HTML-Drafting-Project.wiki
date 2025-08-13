@@ -1,6 +1,6 @@
 # The Basics of *Construction-Mode*
 
-[Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project.md)
+[Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project)
 
 ![d_hbl.png](./0_images/d_hbl.png)
 

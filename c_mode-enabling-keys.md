@@ -1,6 +1,6 @@
 # Mode Enabling Keys
 
-[Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project.md)
+[Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project)
 
 ![i_hbl.png](./0_images/i_hbl.png)
 

@@ -1,6 +1,6 @@
 # The Basics of *Style-Mode*
 
-[Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project.md)
+[Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project)
 
 ![e_hbl.png](./0_images/e_hbl.png)
 

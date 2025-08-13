@@ -1,6 +1,6 @@
 # Why the Shift Key? Why the Caps Lock?
 
-[Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project.md)
+[Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project)
 
 ![g_hbl.png](./0_images/g_hbl.png)
 
@@ -10,7 +10,7 @@ In the HW HTML Drafting Program, the shift key is very important. As a general r
 
 The _Three Colour System_ is deeply ingrained into the foundation of this project, and permeates through all program functionalities. This has the effect of a _cohesion_, tying the program together tightly with this strong and weighty regiment. To read more about the _Three Colour System_ employed by the HW HTML Drafting Program, follow the link:
 
-### [The _Three Colour System_: A Tripartite Selection System Designed for Effective HTML Management](f_The-Three-Colour-System.md)
+### [The _Three Colour System_: A Tripartite Selection System Designed for Effective HTML Management](f_The-Three-Colour-System)
 
 Yes, the `shift` key enables a keyboard or mouse function to be applied to an entire group. This simple and general rule allows us to describe the user experience of the program in fewer words, and it clearer terms, hence reducing the learning curve to a more casual and shallow meander. There are some things to learn but, it's not as overwhelming as with other programs.
 
