@@ -1,3 +1,5 @@
+![Introduction To The HW HTML Drafting Project](./0_images/q_a_Introduction-to-the-HW-HTML-Drafting-Project.png)
+
 # Introduction To The HW HTML Drafting Project
 
 [**Return to 'Wiki Home: A Descriptive Contents'**](Home)
