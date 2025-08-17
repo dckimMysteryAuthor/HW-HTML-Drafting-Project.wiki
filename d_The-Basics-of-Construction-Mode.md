@@ -77,9 +77,26 @@ Or just go right ahead, and read on about the next group of keys.
 
 ![Mode-enabling keys, which also select the active tuner](./1_keymaps/d_keymap.png)
 
+To give them briefly in order:
+- `W`: manages windows
+- `E`: can change the part edges
+- `T`: deals with the [Three Colour System](f_The_Three_Colour_System)
+- `D`: very similar to `G` only the copies will be duplicates
+- `G`: allows parts to be moved around the screen using `HJKL`
+- `Z`: uses `HJKL` to change the z-index (the stacking order)
 
+There is also a tiny page giving this:
+[Mode-enabling keys](c_mode-enabling-keys)
+
+I suggest that you familiarize yourself with the information in the link above.
+
+All of these keys will change the behaviour of the major keys: `HJKL`.
+These keys are used very frequently, and are very important to remember. But, just think, if you can remember how those keys work, you might also be learning the keystrokes that will later unlock for you the [ancient text-editor called VI](https://en.m.wikipedia.org/Vi_(text_editor)). That could be real asset for coding, and for all other typing purposes. It's somehow just always better than other text-editors.
 
 ![](./1_keymaps/e_keymap.png)
+
+The next thing to mention is that the `W, D, and G` keys will additionally change the behaviour of the following set of keys:
+
 ![](./1_keymaps/f_keymap.png)
 ![](./1_keymaps/g_keymap.png)
 ![](./1_keymaps/h_keymap.png)
