@@ -68,7 +68,8 @@ If we had not pressed the `C` key, the copied part would have appeared at the ri
 ![The part appears to the right.](./0_images/z_mf-demo-4.png)
 
 Notice also that the focus is then transfered automatically to the inserted part.
-Just to give the detail on the last key: `'`, this key should be pressed, and then followed by a `letter key`. When this is used, we will transfer the part focus to the named part.
+
+Now to give the detail on the last key: `'`, this key should be pressed, and then followed by a `letter key`. When this is used, we will transfer the part focus to the named part. Again, this is a lot like [VI](https://en.m.wikipedia.ord/Vi_(text_editor)).
 
 You can read more about the [Part Focusing System](h_part-focusing-system) now if you wish.
 
@@ -76,7 +77,7 @@ Or just go right ahead, and read on about the next group of keys.
 
 ## These are mode-enabling keys, which also give different __tuners__ on the number pad.
 
-![](./1_keymaps/d_keymap.png)
+![Mode-enabling keys, which also select the active tuner](./1_keymaps/d_keymap.png)
 
 
 
