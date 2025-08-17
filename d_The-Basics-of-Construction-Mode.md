@@ -15,12 +15,12 @@ Construction mode is a very important first thing to learn. There are not so man
 
 ## These keys are working mostly the same in both *Construction-Mode* and *Style-Mode*.
 
-I am making a special mention of them here simply because they are the same. I will mention the same ones probably later.
+I am making a special mention of them here simply because they are very similar in both modes. I will mention where they are slightly different.
 
 - `Q` will quit the program. Same with `shift + Q`.
 - `S` will save the file. `shift + S` will prompt for a new filename and then save.
 - `T` will make the mouse paint the [Three Colour System](f_The-Three-Colour-System). In *Construction-Mode* it will also have and effect on the `HJKL` keys. In *Style-Mode* it will not effect `HJKL`.
-- `G` will put us into grab/move mode. In *Style-Mode* this only removed the effect of `T`.
+- `G` will put us into grab/move mode. In *Style-Mode* this only removes the effect of `T`.
 - `V` will perform a *[Document Reflow](g_Document-Reflow)* starting at top right, and finishing at bottom left.
 
 ## Keys that deal with removing/storing parts and getting them back
