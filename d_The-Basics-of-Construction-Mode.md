@@ -1,6 +1,6 @@
 # The Basics of *Construction-Mode*
 
-[The Basics of Construction-Mode](./0_images/v_The-Basics-of-Construction-Mode.png)
+![The Basics of Construction-Mode](./0_images/v_The-Basics-of-Construction-Mode.png)
 
 [Return to 'Introduction to the HW HTML Drafting Project'](a_Introduction-to-the-HW-HTML-Drafting-Project)
 
