@@ -58,7 +58,7 @@ First we have selected the part with either keyboard or mouse:
 
 Then we will press `M` followed by the `A` key (any other letter key would also work):
 
-![The letter will appear in the top corner of the part when it is placed into a register.](./0_images/w_mf-demo-2.png)
+![The letter will appear in the top corner of the part when it is placed into a register.](./0_images/x_mf-demo-2.png)
 
 Then, to show how the system works, we can press the `C` key to give focus to the cursor, and follow that by pressing the `F` key, and then the `A` key to copy the part back at the cursor.
 ![The part that is copied back in from the register will appear either at the cursor, or at the right side of whichever part which has focus.](./0_images/y_mf-demo-3.png)
