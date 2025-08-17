@@ -8,12 +8,9 @@
 
 Construction mode is a very important first thing to learn. There are not so many keys, so let's just jump right in to some of the basics:
 
-![](./1_keymaps/a_keymap.png)
-
+## These keys are working mostly the same in both *Construction-Mode* and *Style-Mode*.
 
 ![](./1_keymaps/b_keymap.png)
-
-## These keys are working mostly the same in both *Construction-Mode* and *Style-Mode*.
 
 I am making a special mention of them here simply because they are very similar in both modes. I will mention where they are slightly different.
 
@@ -75,7 +72,7 @@ You can read more about the [Part Focusing System](h_part-focusing-system) now i
 
 Or just go right ahead, and read on about the next group of keys.
 
-## These are mode-enabling keys, which also give different __tuners__ on the number pad.
+## These are mode-enabling keys, which also select from the __tuners__ on the number pad.
 
 ![Mode-enabling keys, which also select the active tuner](./1_keymaps/d_keymap.png)
 
