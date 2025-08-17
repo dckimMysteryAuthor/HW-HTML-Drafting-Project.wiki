@@ -13,7 +13,10 @@ Construction mode is a very important first thing to learn. There are not so man
 
 ![](./1_keymaps/b_keymap.png)
 
-## These keys are working mostly the same in both *Construction-Mode* and *Style-Mode*. I am making a special mention of them here simply because they are the same. I will mention the same ones probably later.
+## These keys are working mostly the same in both *Construction-Mode* and *Style-Mode*.
+
+I am making a special mention of them here simply because they are the same. I will mention the same ones probably later.
+
 - `Q` will quit the program. Same with `shift + Q`.
 - `S` will save the file. `shift + S` will prompt for a new filename and then save.
 - `T` will make the mouse paint the [Three Colour System](f_The-Three-Colour-System). In *Construction-Mode* it will also have and effect on the `HJKL` keys. In *Style-Mode* it will not effect `HJKL`.
