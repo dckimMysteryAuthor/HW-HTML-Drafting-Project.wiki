@@ -98,6 +98,28 @@ These keys are used very frequently, and are very important to remember. But, ju
 The next thing to mention is that the `W, D, and G` keys will additionally change the behaviour of the following set of keys:
 
 ![](./1_keymaps/f_keymap.png)
+
+# These keys do the very important job of putting in new parts or new windows.
+
+If we are in `W`-mode then `ADINO` will place a new window in various locations.If you are familiar with VI: The rules for how this will work is almost exactly what you would expect.
+For those who are not familiar:
+- `I` will put a new part on the immediate left
+- `A` will put a new part on the immediate right
+- `O` will put a new part directly beneath
+- `shift + O` will place the part directly above
+- `shift + I` will place the part at screen left, against the edge
+- `shift + A` will place the new part at screen righ, against the edge
+
+These key-bindings have been chosen to correspond as closely as possible to the same motions in the text editor, VI.
+
+When you are in `W`-mode, the action will be on the windows;
+             in `G`-mode, the action will be on the part;
+             in `D`-mode, the action will produce a duplicate of the part.
+
+- `shift + N` will put a new part at the cursor location when using `G` or `D` modes
+
+A very crucial thing to try to remember is that `shift + N` will put a new __TAB__ into the browser instead of a new window. This can be a very useful for certain workflows.
+
 ![](./1_keymaps/g_keymap.png)
 ![](./1_keymaps/h_keymap.png)
 ![](./1_keymaps/i_keymap.png)
