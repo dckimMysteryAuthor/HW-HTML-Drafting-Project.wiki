@@ -21,21 +21,33 @@ If the mouse seems to be working funny, try pressing `G`, then try pressing `ESC
 
 There are more rotations available when you use the shift key and then use `HJKL`. Just try them!
 
+The `X` key will clear the rotations.
 
+`shift + X` will clear the scale.
+
+Note: What is accomplished from `E` in construction mode is not the same as scaling the part in style mode.
 
 ![](./1_keymaps/k_keymap.png)
 
-I suppose this would be best in the form of a list:
-
-- `W` = user-select
-- `E` = content-editable
-- `W` = user-select
-- `W` = user-select
-- `W` = user-select
-
+`Y` = Copy Link
+`I` = Alt Text For Image
+`O` = ClassName
 
 ![](./1_keymaps/l_keymap.png)
+
+`W` = user-select
+`E` = content-editable
+`R` = border-radius
+
 ![](./1_keymaps/m_keymap.png)
+
+These are set to the grid size on the second press but, they enable the 'numpad-tuner' one the first press. Tip: Use the `shift` key also to affect the entire colour group.
+
+`P` = padding
+`A` = alignment
+`D` = download link
+`F` = font-size
+
 ![](./1_keymaps/n_keymap.png)
 ![](./1_keymaps/o_keymap.png)
 ![](./1_keymaps/p_keymap.png)
