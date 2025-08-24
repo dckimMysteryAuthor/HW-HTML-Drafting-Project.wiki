@@ -1,4 +1,4 @@
-![](./1_keymaps/p_keymap.png)
+
 ![](./1_keymaps/q_keymap.png)
 ![](./1_keymaps/r_keymap.png)
 ![](./1_keymaps/s_keymap.png)
