@@ -61,14 +61,4 @@ Use the `N` key when you want to enter text/html from the keyboard.
 
 Note: You can also, clearly, use `ctrl + c` and then hover over a part and use `ctrl + v` to paste html directly into the part. You could line up some notepads for that purpose!
 
-![](./1_keymaps/p_keymap.png)
-![](./1_keymaps/q_keymap.png)
-![](./1_keymaps/r_keymap.png)
-![](./1_keymaps/s_keymap.png)
-![](./1_keymaps/t_keymap.png)
-![](./1_keymaps/u_keymap.png)
-![](./1_keymaps/v_keymap.png)
-![](./1_keymaps/w_keymap.png)
-![](./1_keymaps/x_keymap.png)
-![](./1_keymaps/y_keymap.png)
-![](./1_keymaps/z_keymap.png)
+## Wow, I guess this wiki was brief!
