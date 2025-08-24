@@ -12,6 +12,10 @@ It may be a good idea to see the map of the keys that are basically the same in 
 
 If the mouse seems to be working funny, try pressing `G`, then try pressing `ESC`
 
+If you are wondering about document reflow and z-index read about it here:
+
+### [Document Reflow and Z-Index](g_Document-Reflow-and-Z-Index)
+
 ## These keys will now be for rotation and scale.
 
 ![](./1_keymaps/j_keymap.png)
