@@ -121,12 +121,52 @@ When you are in `W`-mode, the action will be on the windows;
 A very crucial thing to try to remember is that `shift + N` will put a new __TAB__ into the browser instead of a new window. This can be a very useful for certain workflows.
 
 ![](./1_keymaps/g_keymap.png)
+
+# This is fairly __self-explanatory__:
+
+__Q__ and __shift + Q__ = quit
+
+__shift + W__ = append
+
+__S__ and __shift + S__ = save
+
+__shift + F__ = open
+
 ![](./1_keymaps/h_keymap.png)
-![](./1_keymaps/i_keymap.png)
-![](./1_keymaps/j_keymap.png)
-![](./1_keymaps/k_keymap.png)
-![](./1_keymaps/l_keymap.png)
-![](./1_keymaps/m_keymap.png)
-![](./1_keymaps/n_keymap.png)
-![](./1_keymaps/o_keymap.png)
-![](./1_keymaps/p_keymap.png)
+
+# Wrapping and unwrapping the parts:
+
+Wrapping is performed using all of the parts in the document when you use `Y` or `shift + Y`. When we use `shift + U` each colour group will be wrapped separately with like colours.
+
+__Y__ = wrap tight
+
+__shift + Y__ = wrap using the window as the part boundary (good for offsets)
+
+__U__ = unwrap
+
+__shift + U__ = wrap per colour group
+
+# Putting things into the 'Guide Layer'.
+
+The guide layer is useful sometimes, just don't try using it for duplicating things because the ID of the parts are actually ending up with duplicates in the document, which is generally bad. Good news! If you don't know what that means, then it probably doesn't matter for you.
+
+__shift + M__ = copy everything in the document into the guide layer
+
+__shift + R__ = pull everything back out of the guide layer and put it into the document
+
+# Dealing with the cursor:
+
+__C__ = puts the cursor at the part, and might change focus to the cursor
+
+__shift + C__ = bring the part to the cursor location 
+
+# One that might seem strange:
+
+__shift + B__ = copy all of the stuff from the window that opened this one
+
+__B__ = display some part information
+
+
+## What's coming up next?
+
+[Learn about the Part Focusing System](h_part-focusing-system)

@@ -4,5 +4,47 @@
 
 ![One Large Star Centred on a Ribbon](./0_images/e_hbl.png)
 
-... This article is a STUB. I am working on it but, I'm just not that fast. Am I? ...
+It may be a good idea to see the map of the keys that are basically the same in both *Construction-Mode* and style mode.
 
+## These keys stay pretty much the same:
+
+![](./1_keymaps/b_keymap.png)
+
+If the mouse seems to be working funny, try pressing `G`, then try pressing `ESC`
+
+## These keys will now be for rotation and scale.
+
+![](./1_keymaps/j_keymap.png)
+
+- `H` and `L` = scale up, or scale down
+- `J` and `K` = rotate left, rotate right
+
+There are more rotations available when you use the shift key and then use `HJKL`. Just try them!
+
+
+
+![](./1_keymaps/k_keymap.png)
+
+I suppose this would be best in the form of a list:
+
+- `W` = user-select
+- `E` = content-editable
+- `W` = user-select
+- `W` = user-select
+- `W` = user-select
+
+![](./1_keymaps/l_keymap.png)
+![](./1_keymaps/m_keymap.png)
+![](./1_keymaps/n_keymap.png)
+![](./1_keymaps/o_keymap.png)
+![](./1_keymaps/p_keymap.png)
+![](./1_keymaps/q_keymap.png)
+![](./1_keymaps/r_keymap.png)
+![](./1_keymaps/s_keymap.png)
+![](./1_keymaps/t_keymap.png)
+![](./1_keymaps/u_keymap.png)
+![](./1_keymaps/v_keymap.png)
+![](./1_keymaps/w_keymap.png)
+![](./1_keymaps/x_keymap.png)
+![](./1_keymaps/y_keymap.png)
+![](./1_keymaps/z_keymap.png)
